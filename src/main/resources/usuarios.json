@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Elena Ramirez",
+    "email": "elena.ramirez@cibertec.pe",
+    "rol": "ADMIN",
+    "activo": true
+  },
+  {
+    "nombre": "Carlos Soto",
+    "email": "carlos.soto@cibertec.pe",
+    "rol": "USER",
+    "activo": true
+  }
+]

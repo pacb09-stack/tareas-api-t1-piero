@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Plataforma de E-learning",
+    "descripcion": "Desarrollo de un sistema modular para cursos en línea.",
+    "fechaInicio": "2025-01-15",
+    "fechaFin": "2025-06-30",
+    "usuarioId": 1
+  },
+  {
+    "nombre": "App Móvil de Gestión de Tareas",
+    "descripcion": "Diseño e implementación de una aplicación para iOS y Android.",
+    "fechaInicio": "2025-02-01",
+    "fechaFin": "2025-08-01",
+    "usuarioId": 2
+  }
+]

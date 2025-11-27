@@ -1,0 +1,16 @@
+[
+  {
+    "titulo": "Diseño de Base de Datos",
+    "descripcion": "Modelado de la DB para la plataforma de E-learning.",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyectoId": 1
+  },
+  {
+    "titulo": "Configuración del Ambiente de Desarrollo",
+    "descripcion": "Instalar dependencias y configurar el entorno local.",
+    "estado": "EN_PROGRESO",
+    "prioridad": "MEDIA",
+    "proyectoId": 2
+  }
+]
